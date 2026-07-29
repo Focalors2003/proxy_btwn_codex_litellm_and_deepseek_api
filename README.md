@@ -81,6 +81,7 @@ python litellm_2_ds.py
 ```
 
 代理启动在 `http://127.0.0.1:4010`。
+当然也可以使用service以服务的方式启动此程序
 
 ### codex 与 litellm 配置
 参考“整体架构”章节
